@@ -1,0 +1,45 @@
+# Daftar Proyek MCP Google Stitch
+# Diambil melalui tool MCP stitch:list_projects pada 2026-12-25
+# Catatan: Tanpa kredensial atau API key.
+
+Total proyek: 4
+
+1. Akbid Bhakti Husada Portal
+   - Name       : projects/16079738089796648703
+   - Project ID : 16079738089796648703
+   - Visibility : PRIVATE
+   - Type       : DESIGN_V2
+   - Origin     : WEB
+   - User Role  : OWNER
+   - Created    : 2026-12-22T13:11:14.337595Z
+   - Updated    : 2026-12-22T13:16:10.593386Z
+
+2. instagram - @melongo.id
+   - Name       : projects/2015587243421412113
+   - Project ID : 2015587243421412113
+   - Visibility : PRIVATE
+   - Type       : DESIGN_V2
+   - Origin     : WEB
+   - User Role  : OWNER
+   - Created    : 2026-12-12T09:54:28.061107Z
+   - Updated    : 2026-12-12T10:23:11.511763Z
+
+3. Project Melongo
+   - Name       : projects/16533792165790557787
+   - Project ID : 16533792165790557787
+   - Visibility : PRIVATE
+   - Type       : DESIGN_V2
+   - Origin     : WEB
+   - User Role  : OWNER
+   - Created    : 2026-12-11T14:27:20.163583Z
+   - Updated    : 2026-12-11T14:38:43.475808Z
+
+4. Portal-Kampus-C030325047
+   - Name       : projects/12450166168421092320
+   - Project ID : 12450166168421092320
+   - Visibility : PRIVATE
+   - Type       : DESIGN_V2
+   - Origin     : WEB
+   - User Role  : OWNER
+   - Created    : 2026-12-11T14:14:39.203627Z
+   - Updated    : 2026-12-11T14:24:08.231286Z

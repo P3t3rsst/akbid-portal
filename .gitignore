@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+/vendor/
+/node_modules/
+/public/storage
+/public/hot
+/storage/*.key
+/bootstrap/cache/*.php
