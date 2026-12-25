@@ -1,6 +1,10 @@
 <?php
 
+use App\Http\Controllers\Admin\CommunityServiceController as AdminCommunityServiceController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\FacilityController as AdminFacilityController;
+use App\Http\Controllers\Admin\PostController as AdminPostController;
+use App\Http\Controllers\Admin\StudyProgramController as AdminStudyProgramController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\CommunityServiceController;
@@ -33,6 +37,22 @@ Route::post('/logout', [AuthController::class, 'logout'])
 // Admin / Editor Area
 Route::prefix('admin')->name('admin.')->middleware(['auth', 'role:admin,editor'])->group(function (): void {
     Route::get('/', DashboardController::class)->name('dashboard');
+
+    Route::resource('community-services', AdminCommunityServiceController::class)
+        ->names('community_services')
+        ->parameters(['community-services' => 'communityService'])
+        ->except(['show']);
+
+    Route::resource('posts', AdminPostController::class)
+        ->except(['show']);
+
+    Route::resource('study-programs', AdminStudyProgramController::class)
+        ->names('study_programs')
+        ->parameters(['study-programs' => 'studyProgram'])
+        ->except(['show']);
+
+    Route::resource('facilities', AdminFacilityController::class)
+        ->except(['show']);
 
     Route::middleware('role:admin')->group(function (): void {
         Route::resource('users', UserController::class)->except(['show']);

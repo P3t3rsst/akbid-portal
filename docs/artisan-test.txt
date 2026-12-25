@@ -1,5 +1,1 @@
-
-Warning: PHP Startup: Unable to load dynamic library 'pdo_sqlite' (tried: C:\php\ext\pdo_sqlite (The specified module could not be found), C:\php\ext\php_pdo_sqlite.dll (The specified module could not be found)) in Unknown on line 0
-
-Warning: PHP Startup: Unable to load dynamic library 'sqlite3' (tried: C:\php\ext\sqlite3 (The specified module could not be found), C:\php\ext\php_sqlite3.dll (The specified module could not be found)) in Unknown on line 0
-{"tool":"phpunit","result":"passed","tests":9,"passed":9,"assertions":70,"duration_ms":1283}
+{"tool":"phpunit","result":"failed","tests":12,"passed":11,"assertions":103,"duration_ms":1023,"errors":1,"error_details":[{"test":"Tests\\Feature\\AdminCrudTest::test_editor_can_crud_community_services_with_image_upload_and_cleanup","file":"D:\\DESAIN WEB UAS\\akbid-portal\\tests\\Feature\\AdminCrudTest.php","line":33,"message":"GD extension is not installed.","trace":["D:\\DESAIN WEB UAS\\akbid-portal\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Testing\\FileFactory.php:82","D:\\DESAIN WEB UAS\\akbid-portal\\tests\\Feature\\AdminCrudTest.php:33"]}]}

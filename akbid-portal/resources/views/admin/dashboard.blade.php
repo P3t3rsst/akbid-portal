@@ -5,6 +5,8 @@
 @section('content')
     <section class="py-10 md:py-12 bg-surface">
         <div class="max-w-[1240px] mx-auto px-4 md:px-6 flex flex-col gap-8">
+            @include('admin.partials.nav')
+
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-surface-card border border-outline rounded-2xl p-6 shadow-sm">
                 <div class="flex flex-col gap-1 min-w-0">
                     <span class="inline-flex self-start px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm uppercase">
@@ -32,31 +34,37 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                <div class="bg-surface-card border border-outline rounded-2xl p-6">
+                <a href="{{ route('admin.community_services.index') }}" class="bg-surface-card border border-outline rounded-2xl p-6 hover:border-primary transition-colors block">
                     <span class="font-body text-body-sm text-on-surface-muted">Kegiatan Pengabdian</span>
                     <p class="font-headline text-headline-lg text-primary tabular-nums mt-1">{{ $stats['community_services'] }}</p>
-                </div>
-                <div class="bg-surface-card border border-outline rounded-2xl p-6">
+                    <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary mt-3">Kelola Pengabdian <x-icon name="arrow-right" class="w-3.5 h-3.5" /></span>
+                </a>
+                <a href="{{ route('admin.posts.index', ['type' => 'berita']) }}" class="bg-surface-card border border-outline rounded-2xl p-6 hover:border-primary transition-colors block">
                     <span class="font-body text-body-sm text-on-surface-muted">Berita Kampus</span>
                     <p class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">{{ $stats['berita'] }}</p>
-                </div>
-                <div class="bg-surface-card border border-outline rounded-2xl p-6">
+                    <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary mt-3">Kelola Berita <x-icon name="arrow-right" class="w-3.5 h-3.5" /></span>
+                </a>
+                <a href="{{ route('admin.posts.index', ['type' => 'pengumuman']) }}" class="bg-surface-card border border-outline rounded-2xl p-6 hover:border-warm-rose transition-colors block">
                     <span class="font-body text-body-sm text-on-surface-muted">Pengumuman</span>
                     <p class="font-headline text-headline-lg text-warm-rose-dark tabular-nums mt-1">{{ $stats['pengumuman'] }}</p>
-                </div>
-                <div class="bg-surface-card border border-outline rounded-2xl p-6">
+                    <span class="inline-flex items-center gap-1 font-label text-label-sm text-warm-rose-dark mt-3">Kelola Pengumuman <x-icon name="arrow-right" class="w-3.5 h-3.5" /></span>
+                </a>
+                <a href="{{ route('admin.study_programs.index') }}" class="bg-surface-card border border-outline rounded-2xl p-6 hover:border-primary transition-colors block">
                     <span class="font-body text-body-sm text-on-surface-muted">Program Studi</span>
                     <p class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">{{ $stats['study_programs'] }}</p>
-                </div>
-                <div class="bg-surface-card border border-outline rounded-2xl p-6">
+                    <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary mt-3">Kelola Program Studi <x-icon name="arrow-right" class="w-3.5 h-3.5" /></span>
+                </a>
+                <a href="{{ route('admin.facilities.index') }}" class="bg-surface-card border border-outline rounded-2xl p-6 hover:border-primary transition-colors block">
                     <span class="font-body text-body-sm text-on-surface-muted">Fasilitas Kampus</span>
                     <p class="font-headline text-headline-lg text-on-surface tabular-nums mt-1">{{ $stats['facilities'] }}</p>
-                </div>
+                    <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary mt-3">Kelola Fasilitas <x-icon name="arrow-right" class="w-3.5 h-3.5" /></span>
+                </a>
                 @if (isset($stats['users']))
-                    <div class="bg-surface-card border border-outline rounded-2xl p-6">
+                    <a href="{{ route('admin.users.index') }}" class="bg-surface-card border border-outline rounded-2xl p-6 hover:border-primary transition-colors block">
                         <span class="font-body text-body-sm text-on-surface-muted">Pengguna Terdaftar</span>
                         <p class="font-headline text-headline-lg text-primary tabular-nums mt-1">{{ $stats['users'] }}</p>
-                    </div>
+                        <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary mt-3">Kelola Pengguna <x-icon name="arrow-right" class="w-3.5 h-3.5" /></span>
+                    </a>
                 @endif
             </div>
 
