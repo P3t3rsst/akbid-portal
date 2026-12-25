@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="placeholder-title placeholder-desc">
+  <title id="placeholder-title">Gambar tidak tersedia — Akbid Bhakti Husada</title>
+  <desc id="placeholder-desc">Ilustrasi pengganti saat dokumentasi gambar belum diunggah atau gagal dimuat.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E8F3F0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="800" height="500" fill="url(#bg-grad)"/>
+  <rect x="20" y="20" width="760" height="460" rx="16" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- Decorative subtle circles -->
+  <circle cx="110" cy="90" r="64" fill="#0F766E" fill-opacity="0.05"/>
+  <circle cx="705" cy="415" r="84" fill="#BE5B66" fill-opacity="0.06"/>
+
+  <!-- Center Emblem -->
+  <g transform="translate(400 210)">
+    <circle r="56" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <circle r="44" fill="#E8F3F0"/>
+    <!-- Minimal healthcare / image icon -->
+    <g fill="none" stroke="#0F766E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-22" y="-17" width="44" height="34" rx="6" fill="#FFFFFF"/>
+      <circle cx="-10" cy="-6" r="3.5" fill="#BE5B66" stroke="none"/>
+      <path d="M-20 11 L-8 -1 L2 8 L10 0 L20 11"/>
+    </g>
+    <!-- Small medical cross badge -->
+    <g transform="translate(34 -32)">
+      <circle r="13" fill="#0F766E" stroke="#FFFFFF" stroke-width="2.5"/>
+      <path d="M0 -5 V5 M-5 0 H5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Label -->
+  <text x="400" y="310" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#0F172A">
+    Akbid Bhakti Husada
+  </text>
+  <text x="400" y="339" text-anchor="middle" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#475569">
+    Dokumentasi gambar belum tersedia
+  </text>
+</svg>
