@@ -1,6 +1,6 @@
 # akbid-portal
 
-Portal informasi akademik dan layanan publik **Akbid Bhakti Husada** (proyek UAS Desain Web — NIM `C030325047`).
+Portal informasi akademik dan layanan publik **Akbid Bhakti Husada** (proyek UAS Desain Web — NAMA `Siti Nuor Azkia` NIM `C030325047` ABSEN `12`).
 
 ## Tech Stack
 - **Backend & Frontend:** Laravel, Blade, Tailwind CSS, Vite (runtime FrankenPHP di Vercel)
