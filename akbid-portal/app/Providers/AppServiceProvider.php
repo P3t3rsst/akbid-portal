@@ -25,7 +25,7 @@ class AppServiceProvider extends ServiceProvider
     {
         Gate::policy(User::class, UserPolicy::class);
 
-        if ($this->app->environment('production') || request()->isSecure()) {
+        if ($this->app->environment('production')) {
             URL::forceScheme('https');
         }
     }
